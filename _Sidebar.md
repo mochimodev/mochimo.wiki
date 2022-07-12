@@ -7,13 +7,10 @@
 
 ## Getting Started
 
-### Ubuntu/Debian
-
 * **[Mochimo Server](https://github.com/mochimodev/mochimo/wiki/mochimo-server)**
 * **[Mochimo Miner (Cuda)](https://github.com/mochimodev/mochimo/wiki/mochimo-miner)**
 
-### Windows Subsystem for Linux
-<sup><i>(Unofficial guides) - prefer clean Ubuntu where possible</i></sup>
+## Advanced Usage
 
-* **[Mochimo Server on WSL](https://github.com/mochimodev/mochimo/wiki/mochimo-server-wsl)**
-* **[Mochimo Miner (Cuda) on WSL](https://github.com/mochimodev/mochimo/wiki/mochimo-miner-wsl)**
+* **WSL Mochimo Server on WSL** - Soon:tm:
+* **WSL Mochimo Miner (Cuda)** - Soon:tm:

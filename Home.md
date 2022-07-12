@@ -3,8 +3,6 @@ Welcome to the Mochimo Community Wiki. Here you will find various guides for com
 
 But first...
 
-<br/>
-<hr><hr>
 <h1 align="center"><strong>What is Mochimo?</strong></h1>
 
 On Nov. 15, 2018, Matt Zweil, the Architect of Mochimo, wrote his "pitch" for Mochimo in the Discord. This is an excerpt:
@@ -15,8 +13,6 @@ On Nov. 15, 2018, Matt Zweil, the Architect of Mochimo, wrote his "pitch" for Mo
 >
 > Well. You don't have to imagine. It's all done, nothing I just said is speculative. We’ve already built it and it’s waiting for you."
 
-<br/>
-<hr><hr>
 <h1 align="center"><strong>Getting Started</strong></h1>
 
 <div align="center">
@@ -27,12 +23,9 @@ Please find available content on the sidebar --->
 
 </div>
 
-<br/>
-<hr><hr>
-<h1 align="center"><strong>Blockchain</strong></h1>
+<h1 align="center"><strong>Blockchain Overview</strong></h1>
 
 <div align="center">
-	<h2><strong>Overview</strong></h2>
 
 | | | |
 | :-- | :-- | :-: |
@@ -43,9 +36,10 @@ Please find available content on the sidebar --->
 | **Transaction Fee** | 0.0000005 MCM | [API](https://new-api.mochimap.com/chain/mfee) |
 
 </div>
-<hr>
+
+<h1 align="center"><strong>Reward Distribution</strong></h1>
+
 <div align="center">
-	<h2><strong>Reward Distribution</strong></h2>
 
 | | Phase 1 | Phase 2 | Phase 3 |
 | --: | :-: | :-: | :--: |
