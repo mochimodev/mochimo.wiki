@@ -3,7 +3,7 @@ Welcome to the Mochimo Community Wiki. Here you will find various guides for com
 
 But first...
 
-<h1 align="center"><strong>What is Mochimo?</strong></h1>
+## What is Mochimo?
 
 On Nov. 15, 2018, Matt Zweil, the Architect of Mochimo, wrote his "pitch" for Mochimo in the Discord. This is an excerpt:
 
