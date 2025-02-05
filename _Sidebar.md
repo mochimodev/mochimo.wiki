@@ -12,5 +12,5 @@
 
 ## Windows Subsystem for Linux (Advanced)
 
-* **[WSL Mochimo Node](https://github.com/mochimodev/mochimo/wiki/mochimo-node-wsl)**
+* **[WSL Mochimo Node](https://github.com/mochimodev/mochimo/wiki/Mochimo-Node-on-Windows-Subsystem-for-Linux)**
 * **[WSL Mochimo Miner](https://github.com/mochimodev/mochimo/wiki/mochimo-miner-wsl)**
