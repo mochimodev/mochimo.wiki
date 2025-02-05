@@ -10,7 +10,7 @@
 * **[Mochimo Server](https://github.com/mochimodev/mochimo/wiki/mochimo-server)**
 * **[Mochimo Miner (Cuda)](https://github.com/mochimodev/mochimo/wiki/mochimo-miner)**
 
-## Windows Subsystem for Linux (Unofficial Guides)
+## Windows Subsystem for Linux (Advanced)
 
-* ~~**[Mochimo Server on WSL](https://github.com/mochimodev/mochimo/wiki/mochimo-server-wsl)**~~
-* **[Mochimo Miner (Cuda) on WSL](https://github.com/mochimodev/mochimo/wiki/mochimo-miner-wsl)**
+* **[WSL Mochimo Node](https://github.com/mochimodev/mochimo/wiki/mochimo-node-wsl)**
+* **[WSL Mochimo Miner](https://github.com/mochimodev/mochimo/wiki/mochimo-miner-wsl)**
