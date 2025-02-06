@@ -107,6 +107,22 @@ Port 2095 needs to be pointed at the (IP) address of your WSL distribution, or t
 
 Good luck :)
 
+## How do I know the Node is working properly
+
+The Node will search the network for the highest chain and validate it's Tfile. Depending on your system resources, THIS CAN TAKE SOME TIME and may appear to be stuck. Rest assured; it is validating the network chain. After the Tfile is validated, you may notice very frequent poems of haiku in the terminal. This is the node synchronizing with the network. A single line (very easy to miss)...
+```
+Listening...
+```
+... marks the end of synchronization.
+
+After this synchronization point OR when you start seeing large amounts of logs that are not poems of haiku, you can test your node's network connection by going to [https://portchecker.co/](https://portchecker.co/). Your public IP will typically appear automatically, enter port 2095 and test the connection.
+
+You want to see that your port 2095 is OPEN.
+
+IF YOUR PORT IS CLOSED, YOUR NODE IS NOT REACHABLE FROM THE NETWORK AND WILL IS ESSENTIALLY NOT BE WORKING!!!
+
+Figuring out why is the hardest part, most common issues are listed above in Network Configuration Issues.
+
 ## Run into issues?
 
 Let us know on [Discord](https://discord.mochimo.org).
