@@ -29,10 +29,10 @@ wsl --install --no-distribution # if not already installed
 wsl --version # check WSL version is >=2.4.4
 wsl --update # if necessary
 
-# Install Ubuntu-24.04 on Windows Subsystem for Linux:
-wsl --install Ubuntu-24.04 --no-launch
-wsl --manage Ubuntu-24.04 --set-default-user root
-wsl -d Ubuntu-24.04 # starts WSL-Ubuntu
+# Install Ubuntu on Windows Subsystem for Linux:
+wsl --install Ubuntu --no-launch
+ubuntu install --root # install as root
+ubuntu # starts WSL-Ubuntu
 
 # Update Distribution and install package dependencies
 apt update && apt install build-essential git -y
